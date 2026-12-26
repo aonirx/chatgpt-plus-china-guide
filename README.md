@@ -41,7 +41,7 @@
 | 有 iPhone / iPad，准备自行使用美区 Apple 礼品卡 | [直接看 6 步实测图](#支付宝买美区礼品卡实测流程附截图) | $20 礼品卡 7 月实付 ¥135.98，10 月 13 日复测 ¥134.44；购买时按购卡和结账页面核对金额。Pockyt 缺货时看[备用渠道 SEAGM](#seagm) |
 | 没有 iPhone，或 Apple 礼品卡缺货 | [ChatGPT 官方礼品卡](#chatgpt-gift-card) | 不用 Apple ID，在网页上用余额订阅；只限美国、美元计费的账号，兑换后不退。Plus 显示「免费试用 Plus 1 个月」的用户请注意，试用要求绑卡 |
 | 已有海外虚拟卡，想了解能否使用 | [路线 B：虚拟卡说明](#路线-b海外虚拟信用卡技术党可玩但-2026-年基本团灭) | 先核对发卡地区、商户支持及费用 |
-| 希望用微信充值到本人账号 | [查看 AONIR 服务说明](#我们的服务aonir) | Plus ¥168 / 月、Pro 100 ¥730 / 月、Pro 200 ¥1400 / 月，均支持微信自助充值 |
+| 希望用微信充值到本人账号 | [查看 AONIR 服务说明](#我们的服务aonir) | Plus ¥156 / 月、Pro 100 ¥720 / 月、Pro 200 ¥1350 / 月，均支持微信自助充值 |
 | 已有 Plus，经常触及 Work / Codex 用量上限 | [比较 Plus 与 Pro 100](#aonir-plus-pro) | 先确认额外用量是否能解决工作中的实际限制，再选择套餐 |
 | 想了解共享号与本人账号的区别 | [共享号的风险](#shared-account) | 多人共用一个号，聊天内容互相看得到，多地登录容易触发风控 |
 
@@ -659,13 +659,15 @@ AONIR 是本文维护方，提供充值到本人账号的独立第三方会员�
 
 ### ChatGPT Plus、Pro 100 与 Pro 200：价格与选择
 
+AONIR 价格更新于 2026 年 12 月 26 日。Go、Plus、Pro 100 和 Pro 200 均为新老用户同价。
+
 以下为 **2026 年 10 月 20 日核对的 AONIR 人民币服务价格**，均为一次性月度充值：
 
 | 套餐 | AONIR 价格 | 适合谁 | 充值入口 |
 | --- | --- | --- | --- |
-| ChatGPT Plus | **¥168 / 月** | 日常写作、学习、办公与个人编程，当前用量基本够用 | [查看 Plus 套餐与账号要求](https://aonir.com/chatgpt-plus/?utm_source=github&utm_medium=referral&utm_campaign=plus_guide&utm_content=r2_service_section) |
-| **ChatGPT Pro 100**（约 10 倍） | **¥730 / 月** | 经常使用 Work / Codex 做研究、处理文件或编程，Plus 用量限制已影响工作 | [查看 Pro 100 并自助充值](https://aonir.com/chatgpt-pro/?utm_source=github&utm_medium=referral&utm_campaign=plus_guide&utm_content=r2_service_pro_5x) |
-| **ChatGPT Pro 200**（约 20 倍） | **¥1400 / 月** | Pro 100 也经常用完，持续高强度使用 Work / Codex | [查看 Pro 200 并自助充值](https://aonir.com/chatgpt-pro-200/?utm_source=github&utm_medium=referral&utm_campaign=plus_guide&utm_content=r2_service_pro_10x) |
+| ChatGPT Plus | **¥156 / 月** | 日常写作、学习、办公与个人编程，当前用量基本够用 | [查看 Plus 套餐与账号要求](https://aonir.com/chatgpt-plus/?utm_source=github&utm_medium=referral&utm_campaign=plus_guide&utm_content=r2_service_section) |
+| **ChatGPT Pro 100**（约 10 倍） | **¥720 / 月** | 经常使用 Work / Codex 做研究、处理文件或编程，Plus 用量限制已影响工作 | [查看 Pro 100 并自助充值](https://aonir.com/chatgpt-pro/?utm_source=github&utm_medium=referral&utm_campaign=plus_guide&utm_content=r2_service_pro_5x) |
+| **ChatGPT Pro 200**（约 20 倍） | **¥1350 / 月** | Pro 100 也经常用完，持续高强度使用 Work / Codex | [查看 Pro 200 并自助充值](https://aonir.com/chatgpt-pro-200/?utm_source=github&utm_medium=referral&utm_campaign=plus_guide&utm_content=r2_service_pro_10x) |
 
 **怎么选：** 日常使用可以先选 Plus；若经常因用量耗尽中断工作，再考虑 Pro 100（Work / Codex 用量约为 Plus 的 10 倍，10 月 29 日起翻倍）；还不够用，再看 Pro 200（约为 20 倍）。Work 与 Codex 共用套餐用量；按 [OpenAI 当前计划与用量说明](https://learn.chatgpt.com/docs/pricing)，Pro 没有五小时限制，只算每周额度。具体消耗受模型、任务复杂度和运行方式影响，余量与重置时间以账号显示为准；API 另行计费。
 
@@ -707,7 +709,7 @@ AONIR 目前未遇到因充值导致的封号情况，使用的是 Apple 订阅�
 
 ### Q：Plus 和 Pro 怎么选？
 
-先看一周内是否经常触及用量上限。日常写作、学习和编程可以先选 Plus；如果 Work / Codex 经常因用量耗尽中断，再考虑 Pro 100。AONIR 当前 **Plus ¥168 / 月、Pro 100 ¥730 / 月、Pro 200 ¥1400 / 月**，三档均支持微信自助充值，入口见 [上方套餐表](#aonir-plus-pro)。
+先看一周内是否经常触及用量上限。日常写作、学习和编程可以先选 Plus；如果 Work / Codex 经常因用量耗尽中断，再考虑 Pro 100。AONIR 当前 **Plus ¥156 / 月、Pro 100 ¥720 / 月、Pro 200 ¥1350 / 月**，三档均支持微信自助充值，入口见 [上方套餐表](#aonir-plus-pro)。
 
 ### Q：充值失败了怎么办？
 
